@@ -1,0 +1,18 @@
+{
+  "name": "preview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Link preview for club pages",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ipaddr.js": "^2.5.0",
+    "undici": "^6.29.2"
+  }
+}
